@@ -1,549 +1,252 @@
 <p align="center">
-  <img src="assets/mt-agent-icon.png" width="118" alt="MT 智能体" />
+  <img src="assets/icon.png" width="108" alt="MT Agent Icon" />
 </p>
 
-<h1 align="center">MT 智能体 · MT Agent</h1>
+<h1 align="center">MT Agent</h1>
 
 <p align="center">
-  <strong>让 AI 真正参与你的 iPhone 开发、项目处理与真机分析</strong>
-</p>
-
-<p align="center">
-  不只是聊天，也不只是“问代码”。<br/>
-  MT 智能体把 AI、项目工作区、开发能力、构建、逆向分析与 MT 真机动态调试连接到一起，<br/>
-  让一台 iPhone / iPad 本身就能完成越来越完整的工程工作流。
+  <strong>Native iOS &amp; iPadOS AI Engineering Workstation, On-Device Toolchain &amp; Dynamic Analysis Hub</strong>
 </p>
 
 <p align="center">
-  <img alt="iOS 15+" src="https://img.shields.io/badge/iOS-15%2B-111111?style=flat-square&logo=apple">
-  <img alt="TrollStore" src="https://img.shields.io/badge/Install-TrollStore%20%7C%20Jailbreak-0A84FF?style=flat-square">
-  <img alt="AI Agent" src="https://img.shields.io/badge/AI-Agent%20Workspace-5E5CE6?style=flat-square">
-  <img alt="MT Integration" src="https://img.shields.io/badge/MT-动态调试联动-FF9500?style=flat-square">
-  <img alt="Update" src="https://img.shields.io/badge/Update-自动提醒-34C759?style=flat-square">
+  From persistent project workspaces, parallel subagents, Git &amp; GitHub publishing, and on-demand build runtimes<br>
+  to static Mach-O reverse engineering, MCP / Skills / Plugins extensions, and live MT runtime debugging—<br>
+  bringing full-loop software engineering and binary analysis onto a single iPhone or iPad.
 </p>
 
 <p align="center">
-  <a href="https://github.com/susu123oss/MT-Agent/releases"><strong>下载 MT 智能体</strong></a> ·
-  <a href="#为什么是-mt-智能体">核心亮点</a> ·
-  <a href="#mt-智能体能做什么">主要能力</a> ·
-  <a href="#和-mt-内存工具一起用">MT 联动</a> ·
-  <a href="#典型使用场景">使用场景</a> ·
-  <a href="#下载与安装">安装说明</a> ·
-  <a href="#自动更新提醒">自动更新</a>
+  <a href="https://github.com/susu123oss/MT-Agent/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/susu123oss/MT-Agent?style=flat-square&label=Latest%20Release&color=0A84FF"></a>
+  <img alt="iOS 15+" src="https://img.shields.io/badge/iOS-15.0%2B-111827?style=flat-square&logo=apple">
+  <img alt="Architecture" src="https://img.shields.io/badge/Arch-arm64%20%7C%20arm64e-5E5CE6?style=flat-square">
+  <img alt="Environment" src="https://img.shields.io/badge/Install-TrollStore%20%7C%20Rootless%20%7C%20RootHide%20%7C%20Rootful-2563EB?style=flat-square">
+  <img alt="UI Language" src="https://img.shields.io/badge/UI-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-34C759?style=flat-square">
+  <img alt="Co-Built with Google Gemini" src="https://img.shields.io/badge/Co--Built%20with-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
 </p>
-
-> **MT 智能体面向开发、调试、逆向工程学习与已获授权的技术测试。**  
-> 实际可用能力会根据 iOS 版本、TrollStore / 越狱环境、已安装组件以及当前 AI 服务有所不同。
-
----
-
-## 最新版本与下载
 
 <p align="center">
-  <a href="https://github.com/susu123oss/MT-Agent/releases">
-    <img alt="Download MT Agent" src="https://img.shields.io/badge/Download-MT%20Agent-2563EB?style=for-the-badge&logo=github" />
-  </a>
+  <strong>English</strong> · <a href="./README_CN.md">简体中文</a>
 </p>
-
-正式安装包统一发布在：
-
-**[MT-Agent Releases](https://github.com/susu123oss/MT-Agent/releases)**
-
-MT 智能体支持应用内自动检查公开新版本。发现新版本后，会在 **设置 → 帮助与诊断 → 关于** 显示更新提醒和小红点。
-
----
-
-## 为什么是 MT 智能体
-
-在 iPhone 上使用普通 AI，很多时候仍停留在：
-
-> “把代码复制进去 → 问一个问题 → 再自己回项目操作。”
-
-MT 智能体想解决的是另一件事：
-
-> **让 AI 进入真实项目环境，理解当前工作区，并直接参与完整任务。**
-
-它可以围绕一个项目持续工作，而不是每轮都从零开始解释背景。
-
-### 从“回答问题”变成“完成任务”
-
-你可以直接告诉它：
-
-- “看看这个项目为什么编译失败”
-- “把这个闪退日志定位一下”
-- “帮我分析这个 Mach-O”
-- “把这段功能改完并编译”
-- “检查当前项目有哪些问题”
-- “把这几个模块一起梳理一下”
-- “连接 MT，分析这个地址为什么变化”
-- “根据刚才的分析继续写 Hook / 修复代码”
-
-AI 可以结合当前工作区、文件、命令执行结果、附件和已经连接的工具继续处理，而不是只给一段理论答案。
-
----
-
-## MT 智能体是什么
-
-MT 智能体是一款运行在 **iPhone / iPad** 上的 AI Agent 工具。
-
-它把日常开发中常见的几类工作放在同一个移动端体验里：
-
-~~~text
-项目 / 源码 / 日志 / 二进制 / 附件
-                ↓
-            MT 智能体
-                ↓
-      理解 · 分析 · 修改 · 执行
-                ↓
-        构建 · 验证 · 继续处理
-                ↓
-      可选：与 MT 内存工具联动
-                ↓
-           真机动态分析
-~~~
-
-对于很多原本需要“手机 + 电脑 + 多个工具来回切换”的任务，现在可以直接从手机端开始，并持续完成更多步骤。
-
----
-
-## MT 智能体能做什么
-
-### AI 项目工作区
-
-不是把一段代码临时发给 AI，而是让 AI 围绕一个真实工作区工作。
-
-支持：
-
-- 阅读与理解项目文件
-- 跨文件分析代码关系
-- 修改源码和配置
-- 查看项目结构
-- 处理日志与文本附件
-- 执行项目相关命令
-- 继续上一次任务上下文
-- 在多轮对话中持续推进工程任务
-
-适合长期维护项目，而不只是一次性问答。
-
-### 代码与问题分析
-
-面对实际项目问题，可以直接让 AI：
-
-- 查找报错根因
-- 分析崩溃日志
-- 排查兼容性问题
-- 检查修改是否影响其他模块
-- 对比历史实现
-- 阅读大型项目并总结关键逻辑
-- 根据真实结果继续调整方案
-
-尤其适合移动端开发中经常出现的“代码、日志、设备环境混在一起”的问题。
-
-### 多智能体协作
-
-复杂任务可以由多个智能体并行阅读不同模块，再由主智能体统一判断。
-
-例如：
-
-~~~text
-一个智能体看 UI
-一个智能体看开发环境
-一个智能体看日志
-一个智能体看构建问题
-          ↓
-     主智能体汇总
-          ↓
-       给出并执行方案
-~~~
-
-对于大型项目、跨模块问题和需要大量阅读的任务，会比单线程逐个翻文件更高效。
-
-### 文件、日志与附件处理
-
-可以直接把常见资料交给 AI：
-
-- 源码
-- 文本
-- 大段日志
-- 崩溃报告
-- 图片
-- 配置文件
-- 项目附件
-
-适合从“问题现场”直接开始，而不是先人工整理成一段描述。
-
-### 开发与构建
-
-MT 智能体不仅能分析代码，也可以参与真实工程流程：
-
-- 项目修改
-- Git 工作
-- 脚本与自动化
-- 编译
-- 签名
-- 打包
-- 构建结果检查
-- 编译失败继续修复
-
-不同设备环境下可用能力会有所差异，App 会根据当前环境显示实际可用状态。
-
-### 逆向分析辅助
-
-对于 iOS 二进制和逆向工程场景，MT 智能体可以帮助处理：
-
-- App / Mach-O 基本信息
-- Objective-C / Swift 结构
-- 符号与依赖
-- 导入 / 导出
-- 字符串与函数信息
-- 签名与权限信息
-- 现代 iOS 二进制相关结构
-- Hook 前的辅助分析
-
-它的价值不是简单“显示信息”，而是让 AI 能继续理解这些结果，并把它们用于后续判断。
-
-### Skills、插件与扩展能力
-
-MT 智能体可以按需要接入更多能力。
-
-对于用户来说，不需要关心内部实现，只需要知道：
-
-> **AI 能使用的工具不是固定死的，可以随着你的使用环境继续扩展。**
-
-当某项能力已经安装、连接并可用时，AI 可以在合适的任务中使用它。
-
----
-
-## 和 MT 内存工具一起用
-
-这是 MT 智能体很重要的一部分。
-
-**MT 智能体负责理解、分析、决策和工程处理；MT 内存工具负责提供真实的真机动态现场。**
-
-两者组合后，可以形成比单独使用其中任何一个更完整的工作方式。
 
 <p align="center">
-  <a href="https://github.com/susu123oss/MemoryToolkit-Release/releases/latest">
-    <img alt="Download MT Memory Toolkit" src="https://img.shields.io/badge/Download-MT%20内存工具-F97316?style=for-the-badge&logo=github" />
-  </a>
+  <a href="#download--installation">Download</a> ·
+  <a href="#what-is-mt-agent">Overview</a> ·
+  <a href="#core-capabilities">Capabilities</a> ·
+  <a href="#typical-engineering-workflow">Workflow</a> ·
+  <a href="#capability-aware-runtime-hub">Runtime Hub</a> ·
+  <a href="#static-analysis--mt-live-debugging-mcp">MT Collaboration</a> ·
+  <a href="#compatibility--runtime-boundaries">Compatibility</a> ·
+  <a href="#getting-started-path">Getting Started</a> ·
+  <a href="#mt-family-ecosystem">MT Family</a>
 </p>
 
-### 能联动做什么
-
-当用户明确提出动态分析需求，并且 MT 已准备好目标应用后，AI 可以结合 MT 返回的真实运行现场帮助完成：
-
-- 确认当前目标应用
-- 查看运行时地址与模块信息
-- 读取内存数据
-- 分析数据为什么变化
-- 分析断点命中现场
-- 查看寄存器和调用关系
-- 查看附近 ARM64 指令
-- 判断可能的逻辑入口
-- 辅助提出修改或 Hook 思路
-- 再回到项目中继续实现与验证
-
-整个过程不是预设好的“自动死循环”。
-
-**由用户提出目标，AI 再根据当前问题决定是否需要 MT、是否需要静态分析、是否需要构建。**
-
-### 一个更直观的例子
-
-假设你已经在 MT 里找到一个关键地址：
-
-~~~text
-用户：
-“这个值会变化，我想知道是谁改的”
-        ↓
-MT 内存工具：
-提供真实断点现场
-        ↓
-MT 智能体：
-分析寄存器、调用关系、附近指令
-        ↓
-用户：
-“我要让它不再变化”
-        ↓
-MT 智能体：
-继续分析修改方案
-        ↓
-需要时：
-回到项目修改 / Hook / 构建 / 再验证
-~~~
-
-这就是两者联动的意义：
-
-> **MT 告诉 AI 真机上“正在发生什么”，AI 帮你理解“为什么”，再继续完成“下一步怎么做”。**
+> [!NOTE]
+> **MT Agent** is a general-purpose mobile AI engineering workstation designed strictly for software development, build automation, reverse engineering education, and authorized security testing. Available runtime capabilities adapt dynamically to your iOS version, installation environment, and installed toolchains.
 
 ---
 
-## 静态分析 + 真机动态分析 + 工程处理
+## Download &amp; Installation
 
-单独的静态分析只能看到文件里的结构；单独的动态调试只能看到某一刻的现场。
+Download the package matching your iOS environment from [**GitHub Releases**](https://github.com/susu123oss/MT-Agent/releases) (where full version history and bilingual release notes are maintained):
 
-MT 智能体希望把它们连接起来：
+<p align="center">
+  <a href="https://github.com/susu123oss/MT-Agent/releases/latest"><strong>⬇ Download Latest Release</strong></a>
+</p>
 
-~~~mermaid
+| Environment Type | Package &amp; Scheme | Supported iOS Range | Representative Tools | Characteristics &amp; Selection Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **TrollStore**<br>*(No Jailbreak)* | `MT-Agent-*-Lite.tipa`<br>`arm64` Standalone App | `iOS 15.0 – 16.6.1`<br>`16.7 RC` / `17.0` | • **TrollStore** / **TrollStore 2**<br>• *Also recommended for **Bootstrap / Serotonin / NathanLR** semi-jailbreaks* | Installs permanently via CoreTrust without a full jailbreak. Best choice for stock TrollStore devices and semi-jailbreak setups. |
+| **Rootless Jailbreak** | `MT-Agent-*-rootless.deb`<br>`iphoneos-arm64` (`/var/jb`) | `iOS 15.0+` | • **Dopamine** *(Standard)*<br>• **palera1n (Rootless)** / **meowbrek2**<br>• **XinaA15 v2** / **Fugu15 Max** | Mainstream iOS 15+ jailbreak standard. Keeps the sealed system root volume untouched and isolates files under `/var/jb`. |
+| **RootHide Jailbreak** | `MT-Agent-*-roothide.deb`<br>`iphoneos-arm64e` (`.jbroot`) | `iOS 15.0+`<br>*(arm64e devices)* | • **Dopamine (RootHide)**<br>• **Relaxin** / **Relaxin Lite** | Stealth-focused jailbreak using randomized `.jbroot` directories to conceal jailbreak traces; requires `iphoneos-arm64e` packages. |
+| **Rootful Jailbreak** | `MT-Agent-*-rootful.deb`<br>Legacy Rootful (`/Applications`) | `iOS 15.0+`<br>*(e.g. `palera1n` FakeFS)* | • **palera1n (Rootful / FakeFS)** | Classic rootful layout (tagged `iphoneos-arm` in package managers) installed via Sileo, Cydia, or Zebra. |
+
+> [!IMPORTANT]
+> - **Quick Selection Rule**: Stock TrollStore or semi-jailbreak (`Bootstrap` / `Serotonin` / `NathanLR`) → choose **`-Lite.tipa`**; standard Rootless (`Dopamine` / `palera1n` / `XinaA15 v2`) → choose **`-rootless.deb`**; stealth RootHide (`Dopamine RootHide` / `Relaxin`, tagged `iphoneos-arm64e`) → choose **`-roothide.deb`**; FakeFS Rootful → choose **`-rootful.deb`**. Do not cross-install mismatched formats.
+> - **About the Lite Architecture**: Official releases ship as **Lite** packages to keep downloads fast and app updates lightweight. Heavy toolchains (`Codex Runtime`, `Node.js`, `Python`, `Theos`, `ReverseTools`, etc.) are downloaded and verified on demand inside the built-in **Runtime Hub**, and remain intact across app updates.
+
+---
+
+## What Is MT Agent
+
+Most mobile AI apps stop at *"paste a snippet → read a text reply → switch back to a computer to do the real work"*. **MT Agent** embeds an autonomous Codex engineering engine directly inside a real on-device workspace:
+
+| Stage | Objective | How MT Agent Solves It |
+| :--- | :--- | :--- |
+| **1. Understand Context** | Work against real repositories | Multi-file codebase navigation, crash log &amp; attachment ingestion, Git diff awareness, and workspace-isolated **Project Memory** |
+| **2. Plan &amp; Parallelize** | Tackle large multi-module tasks | Interactive step-by-step plans, live To-Do progress tracking, queued message steering, and parallel **Subagents** |
+| **3. Edit, Build &amp; Package** | Ship real artifacts on device | Direct file patching, `Theos / CMake / Ninja / Node.js / Python` builds, compiler protection profiles, and `.deb / .tipa` packaging |
+| **4. Inspect Binaries** | Understand compiled targets | Built-in `ReverseTools` (`radare2` + Mach-O / Objective-C / Swift / Entitlements / Fixups inspection) with workspace staging |
+| **5. Debug Live Runtime** | Verify behavior on hardware | Native **MCP** integration with [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) (`53` runtime tools) for live memory, watchpoint, register, and ARM64 inspection |
+| **6. Version &amp; Publish** | Close the delivery loop | Built-in Git staging, diff review, unified GitHub account credentials, remote push/pull, and one-tap package sharing |
+
+Viewed as a whole, **MT Agent** turns an iPhone or iPad into a self-contained **AI-Native Mobile Software &amp; Reverse Engineering Workstation**.
+
+---
+
+## Core Capabilities
+
+### 1. Native Agent Workspace, Planning &amp; Parallel Subagents
+
+- **Purpose-Built Native iOS UI**: Smooth streaming Markdown rendering, collapsible tool/command/thinking cards, live context-window gauges, camera &amp; clipboard image pasting, and iOS Share Sheet import.
+- **Interactive Steering &amp; Queued Prompts**: Queue follow-up instructions while the agent works, steer active runs mid-flight, or pull queued messages back into the composer with attachments intact.
+- **Parallel Subagents**: Delegate multi-module reading, log triage, or build diagnosis across concurrent subagents and synthesize findings in the main session.
+- **Persistent Project Memory**: Workspace-isolated memory with automatic turn checkpoints keeps architectural context intact across app restarts.
+
+### 2. Multi-Provider Models, Reasoning Tiers &amp; Usage Analytics
+
+| Dimension | Supported Scope |
+| :--- | :--- |
+| **Provider Modes** | Seamless switching between Official account sign-in and Third-Party OpenAI / Anthropic-compatible API providers (preserving independent state) |
+| **Capabilities &amp; Thinking** | Automatic model capability &amp; image-generation discovery · Configurable reasoning effort tiers · Prompt cache &amp; context budget visibility |
+| **Billing &amp; Quotas** | Real-time dual rate-limit rings · Stream-deduplicated token &amp; cost accounting · Multiplier and group-pricing awareness for compatible gateways |
+
+### 3. Built-in Git Source Control &amp; GitHub Integration
+
+- **Visual Repository Management**: Inspect working-tree changes, review syntax-aligned unified diffs, stage/unstage files, commit, and manage branches without typing raw Git commands.
+- **Unified GitHub Account Hub**: Connect GitHub credentials once and reuse them across workspaces for cloning, creating/linking remotes, pushing, and pulling.
+
+### 4. Code Editor, TrueColor Terminal Viewer &amp; Artifact Preview
+
+- **In-App File Editor &amp; Terminal Output**: Edit source files and Markdown directly on device, and inspect command execution logs with full **256-color / TrueColor ANSI** rendering.
+- **Inline Artifact Preview &amp; Package Sharing**: Preview generated `HTML`, `SVG`, `Mermaid` diagrams, images, and Mach-O reports inline—and share compiled `.deb` / `.tipa` packages in one tap.
+
+### 5. MCP, Skills &amp; Plugins Ecosystem
+
+- **Capability-Aware Tool Registry**: Strictly distinguishes *cataloged*, *installed*, and *currently callable* tools so the agent never hallucinates unavailable runtimes.
+- **Native MCP Client**: Supports both **Streamable HTTP** (with automatic stale-session recovery and customizable protocol headers) and local **`stdio`** MCP servers, alongside modular **Skills** and **Plugins**.
+
+### 6. On-Device Build &amp; Compiler Protection Toolchain
+
+- Compile iOS tweaks, standalone utilities, scripts, and web/native modules directly on device through modular `Theos`, `BuildTools`, `Node.js`, and `Python` runtimes, with dedicated settings for compiler-level obfuscation and protection flags.
+
+### 7. Static Mach-O &amp; Binary Reverse Engineering
+
+- Analyze Mach-O headers, load commands, Objective-C classes/selectors, Swift metadata, imports/exports, code signatures, entitlements, chained fixups, and disassembly via `ReverseTools`—automatically staging large app binaries into the workspace and bounding output size to keep agent context clean.
+
+### 8. Mobile Long-Task UX, Floating Capsule &amp; Update Checks
+
+- Designed for sustained mobile sessions with Light/Dark dynamic themes, background task keep-alive, an optional interactive **Floating Agent Capsule** (supporting cross-app pet linking with [**MT AutoClicker**](https://github.com/susu123oss/MT-Auto-clicker)), and in-app GitHub Release update notifications under **Settings → Help &amp; Diagnostics → About**.
+
+---
+
+## Typical Engineering Workflow
+
+```mermaid
 flowchart LR
-    A["项目 / App / 二进制"] --> B["AI 分析"]
-    B --> C["静态结构理解"]
-    C --> D["定位关键代码 / 地址"]
-    D --> E["MT 真机动态现场"]
-    E --> F["寄存器 / 调用关系 / 指令分析"]
-    F --> G["修改思路 / Hook / 修复"]
-    G --> H["构建与验证"]
-    H --> B
-~~~
+    A["Open Workspace / Binary"] --> B["Agent Plan & Subagents"]
+    B --> C1["Edit Code & Git Diff"]
+    B --> C2["Static Mach-O Inspection"]
+    C1 --> D["On-Device Build (Theos / Node / Python)"]
+    C2 --> E["Live MT MCP Debugging"]
+    D --> F["Verify Artifact / Logs"]
+    E --> F
+    F --> G["Commit, Push or Share Package"]
+```
 
-具体是否走完整链路，完全取决于用户需求。
+A typical end-to-end engineering or analysis task on iPhone / iPad progresses naturally:
 
-如果只是改一个 UI，不需要碰动态调试。  
-如果只是分析一个日志，也不会自动启动逆向流程。  
-只有任务真正需要时，AI 才会组合对应能力。
+```text
+Open a Local Project, Crash Log, or Target Binary in MT Agent
+  ↓  Agent explores relevant files/symbols (parallelizing via Subagents when needed)
+  ↓  Connect to MT MemoryToolkit over MCP if live runtime facts or breakpoints are required
+  ↓  Formulate plan, edit source code or hook logic, and run on-device compilation
+  ↓  Inspect TrueColor build logs, preview Artifacts, or validate live on device
+  ↓  Review Git diffs, push to GitHub, or share the resulting .tipa / .deb package
+```
 
----
-
-## 典型使用场景
-
-### 场景 1：直接维护 iOS 项目
-
-~~~text
-打开项目
-  ↓
-告诉 AI 想改什么
-  ↓
-AI 阅读相关代码
-  ↓
-修改并检查影响范围
-  ↓
-编译
-  ↓
-发现问题继续修
-  ↓
-得到最终产物
-~~~
-
-### 场景 2：客户反馈 App 闪退
-
-~~~text
-把崩溃日志交给 AI
-  ↓
-定位异常位置
-  ↓
-结合项目源码分析
-  ↓
-修复
-  ↓
-重新编译验证
-~~~
-
-### 场景 3：分析一个陌生 iOS App
-
-~~~text
-查看二进制信息
-  ↓
-分析类 / 符号 / 函数 / 字符串
-  ↓
-找到感兴趣的区域
-  ↓
-需要时再连接 MT 做真机验证
-~~~
-
-### 场景 4：手机上完成动态调试
-
-~~~text
-MT 中确定目标与地址
-  ↓
-告诉 MT 智能体你的目标
-  ↓
-AI 获取真实运行现场
-  ↓
-分析断点 / 寄存器 / 指令
-  ↓
-继续修改、Hook 或工程处理
-~~~
-
-### 场景 5：大型问题交给多个智能体
-
-~~~text
-一个任务涉及多个模块
-  ↓
-主智能体拆分阅读工作
-  ↓
-多个智能体并行分析
-  ↓
-主智能体统一决策
-  ↓
-继续修改与验证
-~~~
+Static code understanding, live runtime truth, and real compilation happen in one continuous loop—without bouncing between a phone and a desktop IDE.
 
 ---
 
-## 原生 iPhone 使用体验
+## Capability-Aware Runtime Hub
 
-MT 智能体不是把桌面终端直接塞进手机界面。
+To keep the core app nimble, **MT Agent** decouples heavy toolchains into modular packages managed inside the **Runtime Hub**:
 
-它针对移动端长期使用做了专门交互，包括：
+| Runtime Module | Primary Capabilities |
+| :--- | :--- |
+| **Codex Runtime** | Core autonomous agent execution engine &amp; local tool orchestration host |
+| **CoreTools** | Essential CLI engineering utilities (`git`, `curl`, `jq`, `rg`, archive &amp; text tools) |
+| **BuildTools** | Native build systems including `CMake` and `Ninja` |
+| **Node.js** | `node`, `npm`, `npx`, `Corepack`, and JavaScript / TypeScript tooling |
+| **Python** | On-device `CPython` environment for automation, analysis, and build scripts |
+| **Theos** | iOS SDK headers, linkers, signing tools, and `.deb` / `.tipa` packaging pipeline |
+| **Compiler Toolchain** | LLVM/Clang compilation toolchain with configurable code-protection passes |
+| **ReverseTools** | `radare2` (`r2`, `rabin2`, `rasm2`, `radiff2`) plus Mach-O metadata, signature, fixup, and dylib-injection utilities |
 
-- 原生聊天界面
-- 工作区与对话管理
-- 工具执行卡片
-- 思考过程与任务状态
-- 多智能体状态
-- 文件 / 图片附件
-- 深色 / 浅色模式
-- 会话缓存与恢复
-- 长任务过程显示
-- 运行诊断与日志
-- 开发能力管理
-- 更新提醒
-
-目标是让复杂任务在手机上依然能看懂、能继续、能恢复。
+Every runtime installation performs **SHA-256 digest verification**, directory layout checks, **real command execution probes**, signature preparation, and **atomic activation with automatic rollback** on failure.
 
 ---
 
-## AI 服务与模型
+## Static Analysis + MT Live Debugging (`MCP`)
 
-MT 智能体支持当前 App 中提供的 AI 登录方式与第三方模型服务。
+Static inspection shows *how a binary is structured on disk*; dynamic debugging reveals *what it is actually doing in memory right now*.
 
-不同 Provider、模型和账户类型支持的能力可能不同，具体以 App 内实际显示为准。
+When paired on the same device (or over trusted LAN) with [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) or [**MT MemoryToolkit Dark**](https://github.com/susu123oss/MemoryToolkitDark-Release) via **MCP**:
 
-对于需要工具调用、长任务、项目修改或多智能体协作的场景，建议优先选择工具调用能力完整、上下文能力较强的模型。
-
----
-
-## 下载与安装
-
-请从：
-
-**[MT-Agent Releases](https://github.com/susu123oss/MT-Agent/releases)**
-
-下载与你当前设备环境匹配的安装包。
-
-| 环境 | 推荐安装方式 | 说明 |
-| --- | --- | --- |
-| **TrollStore** | TIPA | 推荐普通 TrollStore 用户使用 |
-| **rootful 越狱** | 对应 DEB | 请选择 rootful 包 |
-| **rootless 越狱** | 对应 DEB | 请选择 rootless 包 |
-| **RootHide** | 对应 DEB | 请选择 RootHide 包 |
-
-> 不同环境的软件包不要混装。实际提供哪些安装包，以对应 Release 页面为准。
-
-### Lite 与完整版本
-
-如果某个 Release 同时提供 Lite 与完整版本：
-
-- **Lite**：App 本体更轻，部分开发能力在首次使用时按需准备。
-- **完整版本**：更适合希望预先包含更多环境组件的用户。
-
-对于大多数用户，优先使用 Release 页面标注的推荐版本即可。
+1. **MT Agent** inspects Mach-O structures, symbols, strings, and cross-references statically.
+2. **MT MemoryToolkit** supplies live process attachment, memory search, universal 6-engine symbol trees (`Il2Cpp` / `Unreal` / `Swift` / `ObjC`), `DBGWVR / DBGBVR` hardware breakpoint hits, registers, call stacks, and ARM64 disassembly across `53` MCP tools.
+3. **MT Agent** synthesizes both sides to write verified patches, hooks, or standalone plugins and compile them directly on device.
 
 ---
 
-## 首次使用
+## Compatibility &amp; Runtime Boundaries
 
-第一次打开 MT 智能体，建议先完成一次环境检查。
+| Item | Current Scope &amp; Behavior |
+| :--- | :--- |
+| **System** | iOS / iPadOS 15.0+ |
+| **Architecture** | `iphoneos-arm64` (TrollStore / Rootful / Rootless); `iphoneos-arm64e` packaging for RootHide |
+| **Release Form** | **Lite** core package (`-Lite.tipa` &amp; 3 `.deb` schemes) + on-demand **Runtime Hub** |
+| **UI Language** | Simplified Chinese (`简体中文`) in-app interface (agent converses &amp; codes in any language) |
+| **AI Providers** | User-configured Official sign-in or Third-Party OpenAI / Anthropic compatible APIs |
+| **Environment Probing** | Dynamically adapts process spawning and shell pipelines across TrollStore, Rootless, RootHide, and Rootful setups |
+| **MT Live Collaboration** | Requires [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) or [**MT MemoryToolkit Dark**](https://github.com/susu123oss/MemoryToolkitDark-Release) with MCP enabled |
 
-~~~text
-打开 App
-  ↓
-登录 / 配置 AI 服务
-  ↓
-进入运行诊断或开发能力
-  ↓
-按提示准备需要的组件
-  ↓
-创建 / 打开工作区
-  ↓
-开始对话
-~~~
-
-如果某个任务需要额外能力，App 会根据当前环境提供相应入口。
-
-不需要为了“可能以后会用”一次性配置所有东西。
+> [!TIP]
+> You do not need to install every Runtime upfront. Start with **Codex Runtime** (and **CoreTools** for Git/search), then install `Node.js`, `Python`, `Theos`, or `ReverseTools` only when a project calls for them.
 
 ---
 
-## 自动更新提醒
+## Getting Started Path
 
-MT 智能体会检查本发布仓库的公开新版本。
-
-发现新版本后：
-
-1. 打开 **设置**
-2. 找到 **帮助与诊断**
-3. **关于** 会出现更新提示和红点
-4. 进入“关于”可以查看当前版本、检查更新并前往 Release 页面
-
-更新提醒不会偷偷替换你的 App。
-
-TrollStore、rootful、rootless、RootHide 的安装方式不同，因此正式更新仍由用户确认并选择正确安装包。
+1. Install the package matching your TrollStore or jailbreak environment and launch **MT Agent**.
+2. Sign in or configure your preferred AI provider and model under **Settings**.
+3. Open the **Runtime Hub** to prepare **Codex Runtime** (plus any language/build toolchains your workflow needs).
+4. Create or open a **Workspace** (or clone a repository through the built-in **Git / GitHub** panel) and ask the agent to explore or modify a real feature.
+5. Try **Subagents** and **Artifact Preview** on larger multi-file tasks or architecture reviews.
+6. Connect [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) or [**MT MemoryToolkit Dark**](https://github.com/susu123oss/MemoryToolkitDark-Release) via **MCP** whenever you want static analysis and live ARM64 runtime debugging working side by side.
 
 ---
 
-## MT 内存工具下载
+## MT Family Ecosystem
 
-MT 内存工具是独立 App。
+**MT Agent** is the AI engineering hub of the **MT Family**—four specialized iOS tools sharing unified design craft and cross-tool workflows:
 
-如果你需要真机内存分析、断点、寄存器和动态调试联动，请安装：
-
-<p align="center">
-  <a href="https://github.com/susu123oss/MemoryToolkit-Release/releases/latest">
-    <img alt="MemoryToolkit" src="https://img.shields.io/badge/MT%20内存工具-前往下载-F97316?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-**[MemoryToolkit Release](https://github.com/susu123oss/MemoryToolkit-Release/releases/latest)**
-
-只做普通 AI 编程、项目处理和构建任务时，不要求安装 MT 内存工具。
+| Product | Positioning | Target Environment | Public Releases |
+| :--- | :--- | :--- | :--- |
+| [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) | iOS ARM64 Dynamic Memory Analysis, Hardware Breakpoint &amp; Automation Workbench | `TrollStore` · `Rootless` · `RootHide` · `Rootful` (`iOS 14.0+`) | [Releases](https://github.com/susu123oss/MemoryToolkit-Release/releases/latest) |
+| [**MT MemoryToolkit Dark**](https://github.com/susu123oss/MemoryToolkitDark-Release) | High-iOS Sideload `arm64e` Dynamic Memory Analysis &amp; Hardware Breakpoint Workbench | Sideload `.tipa / .ipa` · No JB · No TrollStore (`iOS 17.0–18.7.1` · `26.0–26.0.1`) | [Releases](https://github.com/susu123oss/MemoryToolkitDark-Release/releases/latest) |
+| **MT Agent** *(Current)* | Native iOS/iPadOS AI Engineering Workstation (Codex, Runtimes, Git, ReverseTools &amp; Live MT MCP) | **`TrollStore` · `Rootless` · `RootHide` · `Rootful`** (`iOS 15.0+`) | [**Releases**](https://github.com/susu123oss/MT-Agent/releases/latest) |
+| [**MT AutoClicker**](https://github.com/susu123oss/MT-Auto-clicker) | Persistent Visual Recognition (`PP-OCRv6` / Image / Color / Node) &amp; Touch Automation Runtime | `TrollStore` · `Rootless` · `RootHide` · `Rootful` (`iOS 14.0+`) | [Releases](https://github.com/susu123oss/MT-Auto-clicker/releases/latest) |
 
 ---
 
-## 支持环境
+## Responsible Use &amp; Safety
 
-| 项目 | 当前范围 |
-| --- | --- |
-| **系统** | iOS 15+ |
-| **设备** | iPhone / iPad |
-| **安装方式** | TrollStore / 支持的越狱环境 |
-| **AI** | App 当前支持的官方登录或第三方模型服务 |
-| **项目工作区** | 本地项目与 App 可访问的工作目录 |
-| **MT 联动** | 需要单独安装 MT 内存工具，并以当前设备实际能力为准 |
-| **更新** | 从本仓库公开 Releases 检查新版本 |
-
-不同 iOS 版本、设备、安装方式和权限环境会影响部分能力。
-
-如果某项能力当前不可用，App 应以实际检测结果为准，而不是假装已经支持。
+- Use **only** on repositories, binaries, devices, and environments you own, develop, or hold explicit authorization to test.
+- Always review AI-generated code edits, shell commands, binary modifications, and live MCP debugging actions before deploying or shipping.
+- Keep backups or clean Git commits before running automated multi-file refactors, binary injections, or runtime patches.
 
 ---
 
-## 推荐使用方式
+## A Final Word
 
-如果你第一次使用，可以按这个顺序体验：
+Turning an iPhone or iPad into a genuine engineering workstation—where native conversation UI, verified toolchains, Git workflows, static binary inspection, and live hardware debugging fit together cleanly—demanded obsessive care across every process boundary and interaction detail.
 
-1. 先让 AI **阅读一个真实项目**。
-2. 尝试让它 **修改一个小功能并检查结果**。
-3. 再让它处理 **日志、编译问题或较大的跨文件任务**。
-4. 熟悉后再尝试 **多智能体协作**。
-5. 有逆向需求时使用 **静态分析辅助**。
-6. 需要真机现场时，再安装并连接 **MT 内存工具**。
-
-这样最容易感受到 MT 智能体和普通聊天 AI 的区别。
-
----
-
-## 使用边界
-
-- 仅在你拥有、开发或已经获得明确授权的项目和目标上使用。
-- AI 的代码修改、逆向分析与调试结论应结合实际结果复核。
-- 编译、注入、内存修改、断点和二进制修改都可能造成目标 App 崩溃或数据损坏。
-- 安装更新前请确认下载包与你当前 TrollStore / 越狱环境匹配。
-- 不同 AI 模型的工具调用、上下文和任务完成能力存在差异。
+Driven by a belief that mobile devices deserve real engineering tools, co-engineered alongside **Google Gemini** to bring complex runtime orchestration and crisp native UX together, and refined through continuous real-device use, **MT Agent** is built to help you carry ideas all the way to verified results—wherever you are.
 
 ---
 
 <p align="center">
-  <strong>MT 智能体</strong><br/>
-  不只是告诉你代码该怎么改，而是尽可能和你一起把事情做完。<br/><br/>
-  <strong>AI 项目工作区 × iOS 工程能力 × 逆向分析 × MT 真机动态调试</strong>
+  <strong>MT Agent</strong><br>
+  Understand the codebase, verify live on hardware, and ship directly from your device.<br>
+  <sub>Co-engineered &amp; built together with <strong>Google Gemini</strong></sub>
 </p>
